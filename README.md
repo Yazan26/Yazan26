@@ -13,3 +13,13 @@ Een AI-taxateur voor tweedehands auto's. Plak een Marktplaats- of AutoScout24-li
 [Website](https://yazan26.github.io/taxeer/) · [Live demo](https://yazan26.github.io/taxeer/demo/) · [Code](https://github.com/Yazan26/taxeer)
 
 <br clear="right">
+
+---
+
+#### Uitgelicht: [CyBOK Mindmap](https://github.com/Yazan26/mindmap)
+
+Een interactieve CyBOK-mindmap voor de keuzemodule Cybersecurity (Criterium Gericht Interview). Verken de kennisgebieden van cybersecurity en hoe ze met elkaar samenhangen.
+
+[Live](https://mindmap.webrion.nl/) · [Code](https://github.com/Yazan26/mindmap)
+
+<br clear="right">
