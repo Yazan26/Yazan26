@@ -52,4 +52,4 @@ Verken verschillende kennisgebieden binnen cybersecurity en ontdek hoe deze met 
 
 ---
 
-[Webrion.nl](https://webrion.nl) · [GitHub](https://github.com/Yazan26)
+[Webrion.nl](https://webrion.nl) · [GitHub](https://github.com/Yazan26) - [Inpandig](https://inpandig.webrion.nl)
